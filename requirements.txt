@@ -1,0 +1,6 @@
+PySide6>=6.5
+PyMuPDF>=1.24
+requests>=2.31
+mediapipe>=0.10.14
+onnxruntime>=1.17
+numpy

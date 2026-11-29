@@ -1,0 +1,13 @@
+# Build output and the local Python environment (rebuilt by build_exe.bat)
+.venv/
+build/
+dist/
+*.spec
+__pycache__/
+
+# Your personal reading logs
+sessions/
+selftest.txt
+
+# Downloaded by build_exe.bat, no need to store it
+models/face_landmarker.task
